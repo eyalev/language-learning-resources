@@ -853,5 +853,36 @@
       "structured-course",
       "grammar-reference"
     ]
+  },
+  {
+    "id": "finglish",
+    "name": "Finglish",
+    "url": "https://learnfinglish.com/",
+    "types": [
+      "course"
+    ],
+    "languages": [
+      "persian"
+    ],
+    "levels": [
+      "beginner"
+    ],
+    "skills": [
+      "speaking",
+      "listening",
+      "vocabulary"
+    ],
+    "price": "freemium",
+    "pitch": "Spoken Persian in English letters with native audio; Module 1 free, no signup.",
+    "notes": "A course in everyday spoken Persian written in English letters (Finglish), with native audio on every word and speaking practice in each lesson. Module 1 is free with no signup; the rest of the course needs a paid plan ($14.99 a month or $99.99 a year). It suits English speakers, including heritage learners, who want to talk with family. It teaches spoken Persian, not the Persian script, and starts from zero.",
+    "tags": [
+      "spoken-persian",
+      "heritage-learners",
+      "subscription"
+    ],
+    "popularity": 1,
+    "methods": [
+      "structured-course"
+    ]
   }
 ]

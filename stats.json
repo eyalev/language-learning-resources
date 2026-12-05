@@ -1,19 +1,19 @@
 {
-  "generated": "2026-08-20",
-  "resources": 838,
+  "generated": "2026-12-05",
+  "resources": 839,
   "languageFiles": 33,
   "languages": 32,
   "universalResources": 36,
   "resourcesWithPlatformLinks": 329,
   "platformLinks": 751,
-  "uniquePrimaryDomains": 590,
+  "uniquePrimaryDomains": 591,
   "byPrice": {
     "free": 468,
-    "freemium": 234,
+    "freemium": 235,
     "paid": 136
   },
   "byType": {
-    "course": 258,
+    "course": 259,
     "website": 217,
     "podcast": 204,
     "youtube": 197,
@@ -27,21 +27,21 @@
   },
   "byLevel": {
     "intermediate": 731,
-    "beginner": 594,
+    "beginner": 595,
     "advanced": 464
   },
   "bySkill": {
-    "vocabulary": 624,
-    "listening": 531,
+    "vocabulary": 625,
+    "listening": 532,
     "grammar": 370,
     "reading": 360,
-    "speaking": 186,
+    "speaking": 187,
     "writing": 170,
     "immersion": 155,
     "pronunciation": 123
   },
   "byMethod": {
-    "structured-course": 225,
+    "structured-course": 226,
     "comprehensible-input": 182,
     "grammar-reference": 114,
     "authentic-media": 92,
@@ -53,7 +53,7 @@
     "gamified": 6
   },
   "byPopularity": {
-    "1": 24,
+    "1": 25,
     "2": 349,
     "3": 307,
     "4": 145,
@@ -166,6 +166,12 @@
       "withPlatformLinks": 14,
       "platformLinks": 30
     },
+    "persian": {
+      "resources": 25,
+      "free": 16,
+      "withPlatformLinks": 7,
+      "platformLinks": 15
+    },
     "polish": {
       "resources": 25,
       "free": 14,
@@ -177,12 +183,6 @@
       "free": 14,
       "withPlatformLinks": 10,
       "platformLinks": 21
-    },
-    "persian": {
-      "resources": 24,
-      "free": 16,
-      "withPlatformLinks": 7,
-      "platformLinks": 15
     },
     "ukrainian": {
       "resources": 24,
