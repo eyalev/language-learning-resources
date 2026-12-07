@@ -20890,6 +20890,40 @@
   },
   {
     "language": "polish",
+    "id": "polski-b1",
+    "name": "Polski B1",
+    "url": "https://niutics.pl/b1/en/",
+    "types": [
+      "website",
+      "app"
+    ],
+    "languages": [
+      "polish"
+    ],
+    "levels": [
+      "intermediate"
+    ],
+    "cefr": "B1",
+    "skills": [
+      "listening",
+      "reading",
+      "grammar",
+      "writing",
+      "speaking"
+    ],
+    "price": "freemium",
+    "pitch": "Polish B1 state exam practice with a free full test and multilingual explanations.",
+    "notes": "An unofficial Polish B1 state exam practice app covering listening, reading, grammar, writing and speaking, with explanations in English, Ukrainian, Russian and Polish. The offline PWA requires no registration; audio can be downloaded for offline use. One full practice test is free; two additional tests, a grammar exercise bank and mistake review require a paid pack. Writing and speaking use self-assessment rather than examiner feedback.",
+    "tags": [
+      "exam-prep",
+      "offline",
+      "pwa"
+    ],
+    "popularity": 1,
+    "methods": []
+  },
+  {
+    "language": "polish",
     "id": "polski-daily",
     "name": "Polski Daily",
     "url": "https://polskidaily.eu/",
