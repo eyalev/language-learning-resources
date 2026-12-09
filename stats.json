@@ -1,40 +1,40 @@
 {
-  "generated": "2026-08-20",
-  "resources": 838,
+  "generated": "2026-12-09",
+  "resources": 839,
   "languageFiles": 33,
   "languages": 32,
   "universalResources": 36,
-  "resourcesWithPlatformLinks": 329,
-  "platformLinks": 751,
-  "uniquePrimaryDomains": 590,
+  "resourcesWithPlatformLinks": 330,
+  "platformLinks": 753,
+  "uniquePrimaryDomains": 591,
   "byPrice": {
     "free": 468,
-    "freemium": 234,
+    "freemium": 235,
     "paid": 136
   },
   "byType": {
     "course": 258,
-    "website": 217,
+    "website": 218,
     "podcast": 204,
     "youtube": 197,
     "media": 108,
+    "tool": 93,
     "book": 92,
-    "tool": 92,
     "dictionary": 89,
-    "app": 81,
+    "app": 82,
     "community": 40,
     "tutoring": 37
   },
   "byLevel": {
-    "intermediate": 731,
-    "beginner": 594,
-    "advanced": 464
+    "intermediate": 732,
+    "beginner": 595,
+    "advanced": 465
   },
   "bySkill": {
-    "vocabulary": 624,
-    "listening": 531,
+    "vocabulary": 625,
+    "listening": 532,
     "grammar": 370,
-    "reading": 360,
+    "reading": 361,
     "speaking": 186,
     "writing": 170,
     "immersion": 155,
@@ -42,11 +42,11 @@
   },
   "byMethod": {
     "structured-course": 225,
-    "comprehensible-input": 182,
+    "comprehensible-input": 183,
     "grammar-reference": 114,
     "authentic-media": 92,
     "conversation-practice": 42,
-    "graded-reading": 40,
+    "graded-reading": 41,
     "pronunciation-training": 31,
     "flashcards": 19,
     "audio-method": 18,
@@ -54,7 +54,7 @@
   },
   "byPopularity": {
     "1": 24,
-    "2": 349,
+    "2": 350,
     "3": 307,
     "4": 145,
     "5": 13
@@ -63,8 +63,8 @@
     "Apple Podcasts": 178,
     "RSS": 167,
     "YouTube": 151,
+    "App Store": 77,
     "Google Play": 77,
-    "App Store": 76,
     "Spotify": 73,
     "Podcast": 6,
     "Website": 4,
@@ -76,6 +76,7 @@
     "Spreaker": 1,
     "Free grammar": 1,
     "r/LearnHindi": 1,
+    "Android APK": 1,
     "NoW2": 1,
     "Her på berget": 1,
     "Grammar PDF": 1,
@@ -86,8 +87,14 @@
     "r2u.org.ua": 1,
     "r/Vietnamese": 1
   },
-  "distinctTags": 344,
+  "distinctTags": 345,
   "perLanguage": {
+    "japanese": {
+      "resources": 36,
+      "free": 20,
+      "withPlatformLinks": 14,
+      "platformLinks": 27
+    },
     "universal": {
       "resources": 36,
       "free": 8,
@@ -105,12 +112,6 @@
       "free": 16,
       "withPlatformLinks": 17,
       "platformLinks": 40
-    },
-    "japanese": {
-      "resources": 35,
-      "free": 20,
-      "withPlatformLinks": 13,
-      "platformLinks": 25
     },
     "english": {
       "resources": 34,

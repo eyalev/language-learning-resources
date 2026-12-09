@@ -1181,5 +1181,53 @@
     "methods": [
       "grammar-reference"
     ]
+  },
+  {
+    "id": "jlpt-read",
+    "name": "JLPT Read",
+    "url": "https://jlptread.com/",
+    "types": [
+      "app",
+      "website",
+      "tool"
+    ],
+    "languages": [
+      "japanese"
+    ],
+    "levels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "cefr": "A1–C1",
+    "skills": [
+      "reading",
+      "listening",
+      "vocabulary"
+    ],
+    "price": "freemium",
+    "pitch": "JLPT N5–N1 Japanese graded stories with toggleable furigana, audio, and 6-language translations.",
+    "notes": "Short original and classic Japanese stories written across JLPT N5–N1, with most stories available at two adjacent levels so learners can reread at a higher tier. Includes toggleable furigana, natural audio narration, tap-to-lookup dictionary, kanji stroke order, and free no-login tools on Web, iOS, and Android. Best for structured extensive reading from late beginner through upper-intermediate; free accounts have daily reading and lookup allowances while unlimited access requires Pro.",
+    "tags": [
+      "graded-reader",
+      "jlpt",
+      "furigana",
+      "kanji"
+    ],
+    "popularity": 2,
+    "methods": [
+      "graded-reading",
+      "comprehensible-input"
+    ],
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6831105301"
+      },
+      {
+        "label": "Android APK",
+        "url": "https://jlptread.com/android"
+      }
+    ]
   }
 ]
