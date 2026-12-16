@@ -1,25 +1,25 @@
 {
-  "generated": "2026-08-20",
-  "resources": 838,
+  "generated": "2026-12-13",
+  "resources": 839,
   "languageFiles": 33,
   "languages": 32,
   "universalResources": 36,
   "resourcesWithPlatformLinks": 329,
   "platformLinks": 751,
-  "uniquePrimaryDomains": 590,
+  "uniquePrimaryDomains": 591,
   "byPrice": {
-    "free": 468,
+    "free": 469,
     "freemium": 234,
     "paid": 136
   },
   "byType": {
     "course": 258,
-    "website": 217,
+    "website": 218,
     "podcast": 204,
     "youtube": 197,
     "media": 108,
+    "tool": 93,
     "book": 92,
-    "tool": 92,
     "dictionary": 89,
     "app": 81,
     "community": 40,
@@ -27,18 +27,18 @@
   },
   "byLevel": {
     "intermediate": 731,
-    "beginner": 594,
+    "beginner": 595,
     "advanced": 464
   },
   "bySkill": {
     "vocabulary": 624,
-    "listening": 531,
+    "listening": 532,
     "grammar": 370,
     "reading": 360,
     "speaking": 186,
     "writing": 170,
     "immersion": 155,
-    "pronunciation": 123
+    "pronunciation": 124
   },
   "byMethod": {
     "structured-course": 225,
@@ -53,7 +53,7 @@
     "gamified": 6
   },
   "byPopularity": {
-    "1": 24,
+    "1": 25,
     "2": 349,
     "3": 307,
     "4": 145,
@@ -125,8 +125,8 @@
       "platformLinks": 27
     },
     "french": {
-      "resources": 31,
-      "free": 12,
+      "resources": 32,
+      "free": 13,
       "withPlatformLinks": 17,
       "platformLinks": 42
     },

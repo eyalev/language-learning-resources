@@ -1256,5 +1256,30 @@
     "methods": [
       "structured-course"
     ]
+  },
+  {
+    "id": "parle-french-sound-chart",
+    "name": "Parle French sound chart",
+    "url": "https://getparle.app/french-sound-chart/",
+    "types": [
+      "tool",
+      "website"
+    ],
+    "languages": [
+      "french"
+    ],
+    "levels": [
+      "beginner"
+    ],
+    "cefr": "A0–A2",
+    "skills": [
+      "pronunciation",
+      "listening"
+    ],
+    "price": "free",
+    "pitch": "Hear 35 French sounds alongside IPA symbols, spellings and example words.",
+    "notes": "Beginners can pick a sound, play the clip and try a mouth-position cue before saying an example word. The printable reference is handy for a class, and the chart works without an account. The audio mixes 29 synthesized clips with six recorded IPA samples. It does not listen to you or rate your pronunciation. Suggested by the maker.",
+    "popularity": 1,
+    "methods": []
   }
 ]
