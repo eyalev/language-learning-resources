@@ -1181,5 +1181,31 @@
     "methods": [
       "grammar-reference"
     ]
+  },
+  {
+    "id": "lingrove-japanese-listening",
+    "name": "Lingrove Japanese listening",
+    "url": "https://lingrove-app.com/play?lang=en&course=ja&next=ja-first",
+    "types": [
+      "website",
+      "course"
+    ],
+    "languages": [
+      "japanese"
+    ],
+    "levels": [
+      "beginner"
+    ],
+    "cefr": "A1",
+    "skills": [
+      "listening"
+    ],
+    "price": "freemium",
+    "pitch": "An English-guided Japanese listening quiz you can try without signing up.",
+    "notes": "The opening exercise plays synthesized Japanese and asks what the speaker is doing. It suits absolute beginners who want a short, guided multiple-choice task. You can try it in a browser without an account; continuing into regular lessons requires an account, and some content and features are paid.",
+    "popularity": 1,
+    "methods": [
+      "structured-course"
+    ]
   }
 ]
