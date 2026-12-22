@@ -974,14 +974,19 @@
     "tags": [
       "children",
       "ios",
+      "android",
       "offline"
     ],
-    "pitch": "Free Korean picture-and-audio activities for ages 4–8 on iPhone and iPad.",
-    "notes": "Children listen to Korean and choose or match pictures, with first Hangul sounds and everyday school phrases. Parent guidance is available in English, Korean, Japanese, Simplified Chinese and Vietnamese. The app is free, with no ads, purchases, subscriptions or signup, and its core activities work offline. It is designed for ages 4–8 on iPhone/iPad, not an adult conversation course or TOPIK preparation; progress stays on the device.",
+    "pitch": "Free Korean picture-and-audio activities for ages 4–8 on iPhone, iPad and Android.",
+    "notes": "Children listen to Korean and choose or match pictures, with first Hangul sounds and everyday school phrases. Parent guidance is available in English, Korean, Japanese, Simplified Chinese and Vietnamese. The app is free, with no ads, purchases, subscriptions or signup, and its core activities work offline. It is designed for ages 4–8, not an adult conversation course or TOPIK preparation; progress stays on the device.",
     "links": [
       {
         "label": "App Store",
         "url": "https://apps.apple.com/us/app/korean-bridge-hangul-for-kids/id6801205183"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.pifl.pipi.bridge"
       }
     ]
   }

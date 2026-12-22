@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-07",
+  "generated": "2026-12-22",
   "resources": 839,
   "languageFiles": 33,
   "languages": 32,
   "universalResources": 36,
   "resourcesWithPlatformLinks": 330,
-  "platformLinks": 752,
+  "platformLinks": 753,
   "uniquePrimaryDomains": 591,
   "byPrice": {
     "free": 469,
@@ -63,8 +63,8 @@
     "Apple Podcasts": 178,
     "RSS": 167,
     "YouTube": 151,
+    "Google Play": 78,
     "App Store": 77,
-    "Google Play": 77,
     "Spotify": 73,
     "Podcast": 6,
     "Website": 4,
@@ -146,7 +146,7 @@
       "resources": 30,
       "free": 22,
       "withPlatformLinks": 13,
-      "platformLinks": 22
+      "platformLinks": 23
     },
     "spanish": {
       "resources": 30,
