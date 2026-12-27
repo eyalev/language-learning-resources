@@ -6677,6 +6677,51 @@
   },
   {
     "language": "english",
+    "id": "lingo-arena",
+    "name": "Lingo Arena",
+    "url": "https://lingo-arena.com/",
+    "types": [
+      "app",
+      "website"
+    ],
+    "languages": [
+      "english"
+    ],
+    "levels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "cefr": "A1–C2",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "listening",
+      "speaking",
+      "reading",
+      "writing"
+    ],
+    "price": "freemium",
+    "pitch": "Level-matched English vocabulary and grammar practice with AI explanations and conversation.",
+    "notes": "Practice sets are matched to the learner's CEFR level, from A1 to C2, and every question comes with a knowledge-point explanation of the vocabulary or grammar it tests. It also covers listening, speaking, reading and writing, plus real-time conversation by text or voice with corrections, and the same app teaches French and Japanese. The free plan allows daily practice, with paid upgrades for more. It is a young product with a smaller community than the established apps, and it suits learners who want structured level-by-level practice rather than open-ended immersion.",
+    "tags": [
+      "cefr",
+      "ai"
+    ],
+    "popularity": 1,
+    "methods": [
+      "structured-course",
+      "conversation-practice"
+    ],
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6831537813"
+      }
+    ]
+  },
+  {
+    "language": "english",
     "id": "ludwig-guru",
     "name": "Ludwig",
     "url": "https://ludwig.guru/",
