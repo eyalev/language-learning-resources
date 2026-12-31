@@ -1,4 +1,36 @@
 [
+    {
+    "id": "langsi",
+    "name": "Langsi",
+    "url": "https://langsi.app/",
+    "types": [
+      "app",
+      "tool"
+    ],
+    "languages": [
+      "*"
+    ],
+    "levels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "skills": [
+      "vocabulary",
+      "reading",
+      "listening",
+      "speaking",
+      "pronunciation"
+    ],
+    "price": "freemium",
+    "pitch": "Personalized multilingual vocabulary learning with contextual examples and games.",
+    "notes": "Langsi adapts daily exercises and spaced repetition to each learner's individual vocabulary knowledge, supporting direct learning between multiple languages without requiring English as an intermediary. It combines contextual examples, word-by-word translations, AI dialogues, pronunciation training and language-specific interactive games. Teachers can create custom vocabulary lists that their students can practice for free. Primarily designed for vocabulary acquisition rather than a complete language curriculum, it is available on Web and Android.",
+    "popularity": 1,
+    "methods": [
+      "flashcards",
+      "gamified"
+    ]
+  },
   {
     "id": "anki",
     "name": "Anki",
